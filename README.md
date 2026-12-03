@@ -13,6 +13,12 @@ An end-to-end **Data Operations, Rule-Synchronization, and Automated QA Pipeline
 
 ---
 
+## 📸 Live Dashboard Preview
+
+![Studio Central Garment Pipeline Dashboard](assets/garment_pipeline.png)
+
+---
+
 ## 🏗️ Architecture Overview
 
 ```mermaid
