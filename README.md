@@ -13,9 +13,15 @@ An end-to-end **Data Operations, Rule-Synchronization, and Automated QA Pipeline
 
 ---
 
-## 📸 Live Dashboard Preview
+## 📸 Live Dashboard Gallery
 
-![Studio Central Garment Pipeline Dashboard](assets/garment_pipeline.png)
+| Garment & Texturing Pipeline | Photogrammetry Pipeline |
+| :---: | :---: |
+| ![Garment Pipeline](assets/garment_pipeline.png) | ![Photogrammetry Pipeline](assets/photogrammetry_pipeline.png) |
+
+| Character & Rigging Pipeline | Unreal Engine 5 Packaging Hub |
+| :---: | :---: |
+| ![Character Pipeline](assets/character_pipeline.png) | ![Unreal Packaging Hub](assets/unreal_packaging.png) |
 
 ---
 
