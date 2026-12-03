@@ -59,4 +59,3 @@ flowchart LR
 **Siddharth Sharma** — Data Analyst & Data Operations Lead *(3+ years corporate experience at Gmaven & Webscript India)*
 - 🔗 **LinkedIn:** [siddharth-sharma-4813711a5](https://www.linkedin.com/in/siddharth-sharma-4813711a5/)
 - 📧 **Email:** `siddharthatri2612@gmail.com`
-- 📱 **Phone:** `+91 98171 15335`
