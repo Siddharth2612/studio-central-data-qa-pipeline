@@ -323,7 +323,7 @@ function runSLAAlertEngine() {
     let emailsSent = 0;
 
     if (l1Candidates.length > 0 && mgrEmail) {
-      const subjectL1 = "[Ops SLA Alert - L1] " + l1Candidates.length + " Pending/Overdue Recurring Task(s) Requiring Action";
+      const subjectL1 = "[Allo Ops Alert - L1] " + l1Candidates.length + " Pending/Overdue Recurring Task(s) Requiring Action";
       const htmlL1 = buildDashboardEmailHtml_("L1_MANAGER", l1Candidates, sheetUrl, webAppUrl, secretToken, nowStr);
       MailApp.sendEmail({ to: mgrEmail, subject: subjectL1, htmlBody: htmlL1 });
       emailsSent++;
