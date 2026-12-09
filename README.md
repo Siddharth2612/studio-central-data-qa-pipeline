@@ -59,6 +59,9 @@ flowchart LR
 - **🤖 AI & MCP-Assisted Operations**
   - Connected AI assistants via **Model Context Protocol (MCP)** to PostgreSQL, Google Sheets, Gmail, and local automation scripts to accelerate exception triage, reporting, and documentation.
 
+- **⏰ Automated Recurring Operations SLA & Escalation Engine (`Google Sheets + Apps Script`)**
+  - Added a dedicated [`ops_sla_automation/`](ops_sla_automation/ARCHITECTURE.md) system implementing single-point employee tracking, formula-driven cycle rollovers (`Next_Due_Date` with Sunday-skip), `LockService` + lifetime Cycle Idempotency Keys, audit-safe mistake rollback (`REVERTED` snapshots), a 5-minute Email Quota Telemetry monitor, Dual Pivot Tables, 4 executive KPI charts, and **direct Gmail 1-click `doGet` write-back** digests ([`Ops_SLA_Automation.gs`](ops_sla_automation/Ops_SLA_Automation.gs)).
+
 ---
 
 ## 🛠️ Tech Stack
@@ -66,8 +69,8 @@ flowchart LR
 | Layer | Tools |
 | :--- | :--- |
 | **Database & Validation** | PostgreSQL, SQL (Validation, Reconciliation, Anomaly Audits) |
-| **Source Rules & Reporting** | Advanced Excel (`XLOOKUP`, `VLOOKUP`, Pivot Tables), Google Sheets (`IMPORTRANGE`), Looker Studio, Streamlit |
-| **Automation & CI/CD** | Python (AI-assisted scripting), Jenkins, Docker |
+| **Source Rules & Reporting** | Advanced Excel (`XLOOKUP`, `VLOOKUP`, Pivot Tables), Google Sheets (`IMPORTRANGE`, Pivot Tables), Looker Studio, Power BI, Streamlit |
+| **Automation & CI/CD** | Python (AI-assisted scripting), Google Apps Script (`doGet`/`doPost` Webhooks), Jenkins, Docker |
 | **AI & Integration** | Model Context Protocol (MCP), Claude / Gemini CLI & IDE Workflows |
 
 ---
